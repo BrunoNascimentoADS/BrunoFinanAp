@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BrunoFinanAP — Detalhes do empréstimo</title>
+    <link rel="stylesheet" href="./css/styles.css">
+     
+</head>
+<body class="min-h-screen flex bg-[#f8fafc] text-slate-900 antialiased">
+
+  <!-- SIDEBAR ESQUERDA -->
+  <aside class="w-64 shrink-0 bg-[#0b132b] text-slate-300 flex flex-col justify-between min-h-screen select-none">
+    <div>
+      <!-- Logo -->
+      <div class="px-5 pt-6 pb-5 flex items-center gap-2.5">
+        <svg class="w-6 h-6 text-[#60a5fa]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+          <path d="M12 2L20 7V17L12 22L4 17V7L12 2Z" stroke-linecap="round" stroke-linejoin="round" />
+          <circle cx="12" cy="12" r="2.5" fill="currentColor" />
+        </svg>
+        <span class="text-white font-semibold text-[17px] tracking-tight">BrunoFinanAP</span>
+      </div>
+
+      <!-- SEÇÃO PERFIL / CONTA EMPRESARIAL -->
+      <div class="px-3.5 mb-6">
+        <div class="bg-[#16203b] hover:bg-[#1b2747] transition-colors rounded-xl px-3 py-2.5 flex items-center justify-between border border-white/5 cursor-pointer">
+          <div class="flex items-center gap-3 min-w-0">
+            <div class="w-9 h-9 rounded-lg bg-[#25365e] text-[#93c5fd] font-semibold text-xs flex items-center justify-center shrink-0">
+              BR
+            </div>
+            <div class="truncate">
+              <div class="text-white text-[13px] font-medium leading-tight truncate">Bruno Dias</div>
+              <div class="text-slate-400 text-[11px] leading-tight mt-0.5 truncate">Conta empresarial</div>
+            </div>
+          </div>
+          <svg class="w-4 h-4 text-slate-400 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+          </svg>
+        </div>
+      </div>
+
+      <!-- SEÇÃO GESTÃO -->
+      <div class="px-5 mb-2 text-[10px] font-semibold tracking-wider text-slate-400/80 uppercase">
+        Gestão
+      </div>
+
+      <nav class="px-3 space-y-1 text-[13.5px]">
+        <a href="#" class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-slate-300 hover:bg-white/5 hover:text-white transition-colors">
+          <svg class="w-4 h-4 text-slate-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M18 9v3m0 0v3m0-3h3m-3 0h-3m-2-5a4 4 0 11-8 0 4 4 0 018 0zM3 20a6 6 0 0112 0v1H3v-1z" />
+          </svg>
+          <span>Nova conta</span>
+        </a>
+
+        <a href="#" class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-slate-300 hover:bg-white/5 hover:text-white transition-colors">
+          <svg class="w-4 h-4 text-slate-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M15 7a2 2 0 012 2m4 0a6 6 0 01-7.743 5.743L11 17H9v2H7v2H4a1 1 0 01-1-1v-2.586a1 1 0 01.293-.707l5.964-5.964A6 6 0 1121 9z" />
+          </svg>
+          <span>Chaves Pix</span>
+        </a>
+
+        <a href="#" class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-slate-300 hover:bg-white/5 hover:text-white transition-colors">
+          <svg class="w-4 h-4 text-slate-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M7 16V4m0 0L3 8m4-4l4 4m6 0v12m0 0l4-4m-4 4l-4-4" />
+          </svg>
+          <span>Transações</span>
+        </a>
+
+        <a href="#" class="flex items-center gap-3 px-3 py-2.5 rounded-lg bg-[#1d2d50] text-[#93c5fd] font-medium border border-[#3b82f6]/20">
+          <svg class="w-4 h-4 text-[#60a5fa]" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+          </svg>
+          <span>Fatura e crédito</span>
+        </a>
+      </nav>
+    </div>
+
+    <!-- Rodapé da Sidebar -->
+    <div class="pt-4 pb-5">
+      <div class="px-3 space-y-1 text-[13.5px] mb-4">
+        <a href="#" class="flex items-center gap-3 px-3 py-2 rounded-lg text-slate-300 hover:bg-white/5 hover:text-white transition-colors">
+          <svg class="w-4 h-4 text-slate-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M8.228 9c.549-1.165 2.03-2 3.772-2 2.21 0 4 1.343 4 3 0 1.4-1.278 2.575-3.006 2.907-.542.104-.994.54-.994 1.093m0 3h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+          </svg>
+          <span>Central de ajuda</span>
+        </a>
+        <a href="#" class="flex items-center gap-3 px-3 py-2 rounded-lg text-slate-300 hover:bg-white/5 hover:text-white transition-colors">
+          <svg class="w-4 h-4 text-slate-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M17 16l4-4m0 0l-4-4m4 4H7m6 4v1a3 3 0 01-3 3H6a3 3 0 01-3-3V7a3 3 0 013-3h4a3 3 0 013 3v1" />
+          </svg>
+          <span>Sair</span>
+        </a>
+      </div>
+
+      <div class="border-t border-white/10 pt-4 px-5 flex items-center gap-3">
+        <div class="w-8 h-8 rounded-full bg-[#3b82f6] text-white text-xs font-semibold flex items-center justify-center shrink-0">
+          Br
+        </div>
+        <div class="min-w-0">
+          <div class="text-white text-[12.5px] font-medium leading-tight truncate">Bruno Dias</div>
+          <div class="text-slate-400 text-[11px] leading-tight mt-0.5 truncate">rm574851@fiap.com.br</div>
+        </div>
+      </div>
+    </div>
+  </aside>
+
+  <!-- ÁREA PRINCIPAL -->
+  <div class="flex-1 flex flex-col min-w-0">
+
+    <!-- TOPBAR -->
+    <header class="h-16 bg-white border-b border-slate-200/80 px-8 flex items-center justify-between shrink-0">
+      <div>
+        <div class="text-[10px] font-semibold tracking-wider text-slate-400 uppercase">Área financeira</div>
+        <div class="text-[15px] font-semibold text-slate-800 leading-snug">Crédito</div>
+      </div>
+
+      <div class="flex items-center gap-4">
+        <button type="button" aria-label="Buscar" class="w-9 h-9 rounded-full flex items-center justify-center text-slate-500 hover:bg-slate-100 transition-colors">
+          <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35m0 0A7.5 7.5 0 103.5 10.5a7.5 7.5 0 0013.15 6.15z" />
+          </svg>
+        </button>
+
+        <button type="button" aria-label="Notificações" class="w-9 h-9 rounded-full flex items-center justify-center text-slate-500 hover:bg-slate-100 transition-colors relative">
+          <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M15 17h5l-1.405-1.405A2.032 2.032 0 0118 14.158V11a6.002 6.002 0 00-4-5.659V5a2 2 0 10-4 0v.341C7.67 6.165 6 8.388 6 11v3.159c0 .538-.214 1.055-.595 1.436L4 17h5m6 0v1a3 3 0 11-6 0v-1m6 0H9" />
+          </svg>
+        </button>
+
+        <div class="w-9 h-9 rounded-full bg-[#4f46e5] text-white text-xs font-semibold flex items-center justify-center">
+          BR
+        </div>
+      </div>
+    </header>
+
+    <!-- CONTEÚDO -->
+    <main class="flex-1 px-8 py-6 space-y-5 max-w-[1440px] w-full mx-auto">
+
+      <!-- Cabeçalho do contrato -->
+      <div class="flex flex-wrap items-center justify-between gap-4">
+        <div>
+          <div class="text-[11px] font-semibold tracking-wider text-[#2563eb] uppercase">Crédito empresarial</div>
+          <h1 class="text-2xl font-bold text-slate-900 tracking-tight mt-0.5">Detalhes do empréstimo</h1>
+          <p class="text-xs text-slate-500 mt-1">Contrato #BrunoFinanAP RM574851 • Capital de giro</p>
+        </div>
+
+        <button type="button" class="bg-white hover:bg-slate-50 text-slate-700 text-xs font-medium px-4 py-2.5 rounded-lg border border-slate-200 shadow-2xs inline-flex items-center gap-2 transition-colors">
+          <svg class="w-4 h-4 text-slate-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+          </svg>
+          <span>Ver contrato</span>
+        </button>
+      </div>
+
+      <!-- LINHA DE 4 CARDS KPI -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-4">
+
+        <!-- Card 1: Saldo devedor (Destaque azul) -->
+        <div class="rounded-2xl bg-gradient-to-br from-[#1d4ed8] via-[#1e40af] to-[#1e3a8a] text-white p-5 shadow-sm flex flex-col justify-between min-h-[156px]">
+          <div>
+            <div class="text-xs font-medium text-blue-100/90">Saldo devedor</div>
+            <div class="text-[26px] font-bold tracking-tight mt-2">R$ 28.346,72</div>
+            <div class="text-[11px] text-blue-200/80 mt-1">de R$ 35.000,00 contratados</div>
+          </div>
+
+          <div class="mt-4">
+            <div class="w-full h-1.5 rounded-full bg-white/20 overflow-hidden">
+              <div class="h-full rounded-full bg-[#60a5fa]" style="width: 81%;"></div>
+            </div>
+            <div class="text-right text-[10.5px] text-blue-100/90 font-medium mt-1.5">81% restante</div>
+          </div>
+        </div>
+
+        <!-- Card 2: Próxima parcela -->
+        <div class="rounded-2xl bg-white border border-slate-200/80 p-5 shadow-2xs flex flex-col justify-between min-h-[156px]">
+          <div>
+            <div class="text-xs font-medium text-slate-500">Próxima parcela</div>
+            <div class="text-[26px] font-bold text-slate-900 tracking-tight mt-2">R$ 1.284,90</div>
+            <div class="text-[11.5px] text-slate-500 mt-1.5 flex items-center gap-1.5">
+              <svg class="w-3.5 h-3.5 text-slate-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+              </svg>
+              <span>Vence em 10 de outubro</span>
+            </div>
+          </div>
+
+          <div class="mt-4">
+            <a href="#" class="inline-flex items-center gap-1 text-xs font-semibold text-[#2563eb] hover:text-[#1d4ed8]">
+              <span>Pagar agora</span>
+              <span aria-hidden="true">→</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Card 3: Parcelas -->
+        <div class="rounded-2xl bg-white border border-slate-200/80 p-5 shadow-2xs flex flex-col justify-between min-h-[156px]">
+          <div>
+            <div class="text-xs font-medium text-slate-500">Parcelas</div>
+            <div class="mt-2 flex items-baseline gap-1.5">
+              <span class="text-[26px] font-bold text-slate-900 tracking-tight">4</span>
+              <span class="text-xs text-slate-400 font-medium">de 30</span>
+            </div>
+            <div class="text-[11.5px] text-slate-500 mt-1.5">3 pagas • 1 em aberto</div>
+          </div>
+
+          <!-- Barra segmentada de parcelas -->
+          <div class="mt-4 grid grid-cols-10 gap-1">
+            <span class="h-1.5 rounded-full bg-emerald-600"></span>
+            <span class="h-1.5 rounded-full bg-emerald-600"></span>
+            <span class="h-1.5 rounded-full bg-emerald-600"></span>
+            <span class="h-1.5 rounded-full bg-[#2563eb]"></span>
+            <span class="h-1.5 rounded-full bg-slate-200"></span>
+            <span class="h-1.5 rounded-full bg-slate-200"></span>
+            <span class="h-1.5 rounded-full bg-slate-200"></span>
+            <span class="h-1.5 rounded-full bg-slate-200"></span>
+            <span class="h-1.5 rounded-full bg-slate-200"></span>
+            <span class="h-1.5 rounded-full bg-slate-200"></span>
+          </div>
+        </div>
+
+        <!-- Card 4: Taxa contratada -->
+        <div class="rounded-2xl bg-white border border-slate-200/80 p-5 shadow-2xs flex flex-col justify-between min-h-[156px]">
+          <div>
+            <div class="text-xs font-medium text-slate-500">Taxa contratada</div>
+            <div class="mt-2 flex items-baseline gap-1">
+              <span class="text-[26px] font-bold text-slate-900 tracking-tight">1,49%</span>
+              <span class="text-xs text-slate-400 font-medium">a.m.</span>
+            </div>
+            <div class="text-[11px] text-slate-400 mt-1.5">Custo efetivo: 19,42% a.a.</div>
+          </div>
+
+          <div class="mt-4">
+            <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[11px] font-medium bg-emerald-50 text-emerald-700 border border-emerald-200/70">
+              <svg class="w-3 h-3 text-emerald-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+              </svg>
+              <span>Em dia</span>
+            </span>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- LINHA INFERIOR: GRÁFICO + PRÓXIMAS PARCELAS -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 items-stretch">
+
+        <!-- Gráfico: Evolução do saldo (7 colunas) -->
+        <section class="lg:col-span-7 rounded-2xl bg-white border border-slate-200/80 p-6 shadow-2xs flex flex-col justify-between">
+          <div class="flex flex-wrap items-start justify-between gap-2 mb-4">
+            <div>
+              <h2 class="text-[15px] font-semibold text-slate-900">Evolução do saldo</h2>
+              <p class="text-xs text-slate-400 mt-0.5">Projeção do saldo devedor ao longo do contrato.</p>
+            </div>
+
+            <div class="flex items-center gap-4 text-[11px] text-slate-500 pt-0.5">
+              <span class="inline-flex items-center gap-1.5">
+                <span class="w-2 h-2 rounded-full bg-[#1d4ed8]"></span>
+                <span>Saldo devedor</span>
+              </span>
+              <span class="inline-flex items-center gap-1.5">
+                <span class="w-2 h-2 rounded-full bg-slate-400"></span>
+                <span>Projeção</span>
+              </span>
+            </div>
+          </div>
+
+          <!-- SVG do gráfico -->
+          <div class="relative w-full">
+            <svg viewBox="0 0 640 250" class="w-full h-auto overflow-visible">
+              <defs>
+                <linearGradient id="saldoAreaGrad" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#2563eb" stop-opacity="0.16" />
+                  <stop offset="100%" stop-color="#2563eb" stop-opacity="0.01" />
+                </linearGradient>
+              </defs>
+
+              <!-- Linhas de grade horizontais -->
+              <g stroke="#e2e8f0" stroke-width="1" stroke-dasharray="2 2">
+                <line x1="48" y1="24" x2="620" y2="24" />
+                <line x1="48" y1="74" x2="620" y2="74" />
+                <line x1="48" y1="124" x2="620" y2="124" />
+                <line x1="48" y1="174" x2="620" y2="174" />
+              </g>
+              <line x1="48" y1="224" x2="620" y2="224" stroke="#cbd5e1" stroke-width="1" />
+
+              <!-- Labels eixo Y -->
+              <g fill="#94a3b8" font-size="10" text-anchor="end">
+                <text x="40" y="27">35 mil</text>
+                <text x="40" y="77">25 mil</text>
+                <text x="40" y="127">15 mil</text>
+                <text x="40" y="177">5 mil</text>
+                <text x="40" y="227">0</text>
+              </g>
+
+              <!-- Área preenchida sob linha sólida (até ~MAI 25 / ponto atual) -->
+              <path d="M 52 20 L 315 112 L 315 224 L 52 224 Z" fill="url(#saldoAreaGrad)" />
+
+              <!-- Linha sólida (Saldo devedor) -->
+              <polyline
+                fill="none"
+                stroke="#1d4ed8"
+                stroke-width="2.2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                points="52,20 315,112"
+              />
+
+              <!-- Linha tracejada (Projeção) -->
+              <line
+                x1="315"
+                y1="112"
+                x2="612"
+                y2="214"
+                stroke="#94a3b8"
+                stroke-width="1.6"
+                stroke-dasharray="4 4"
+              />
+
+              <!-- Ponto destacado -->
+              <circle cx="315" cy="112" r="5" fill="#ffffff" stroke="#1d4ed8" stroke-width="2.5" />
+
+              <!-- Tooltip flutuante -->
+              <g transform="translate(262, 54)">
+                <rect x="0" y="0" width="106" height="42" rx="7" fill="#ffffff" stroke="#e2e8f0" stroke-width="1" />
+                <text x="53" y="15" text-anchor="middle" fill="#94a3b8" font-size="8" font-weight="600" letter-spacing="0.5">MAI 2025</text>
+                <text x="53" y="31" text-anchor="middle" fill="#0f172a" font-size="11" font-weight="700">R$ 28.346,72</text>
+              </g>
+
+              <!-- Labels eixo X -->
+              <g fill="#94a3b8" font-size="9.5" text-anchor="middle">
+                <text x="55" y="242">MAI 25</text>
+                <text x="195" y="242">NOV 25</text>
+                <text x="335" y="242">MAI 26</text>
+                <text x="475" y="242">NOV 26</text>
+                <text x="612" y="242">MAI 27</text>
+              </g>
+            </svg>
+          </div>
+        </section>
+
+        <!-- Card: Próximas parcelas (5 colunas) -->
+        <section class="lg:col-span-5 rounded-2xl bg-white border border-slate-200/80 p-6 shadow-2xs flex flex-col justify-between">
+          <div>
+            <div class="flex items-start justify-between mb-4">
+              <div>
+                <h2 class="text-[15px] font-semibold text-slate-900">Próximas parcelas</h2>
+                <p class="text-xs text-slate-400 mt-0.5">Calendário de pagamentos</p>
+              </div>
+              <a href="#" class="text-xs font-medium text-[#2563eb] hover:text-[#1d4ed8]">Ver todas</a>
+            </div>
+
+            <div class="divide-y divide-slate-100">
+              <!-- Item 01 -->
+              <div class="py-3 first:pt-1 flex items-center justify-between gap-3">
+                <div class="flex items-center gap-3">
+                  <div class="w-8 h-8 rounded-lg bg-slate-100 text-slate-500 text-xs font-semibold flex items-center justify-center shrink-0">
+                    01
+                  </div>
+                  <div>
+                    <div class="text-xs font-semibold text-slate-800">10 OUT 2026</div>
+                    <div class="text-[11.5px] text-slate-400 mt-0.5">R$ 1.284,90</div>
+                  </div>
+                </div>
+                <span class="px-2.5 py-1 rounded-md text-[11px] font-medium bg-amber-50 text-amber-700 border border-amber-200/70">
+                  Em aberto
+                </span>
+              </div>
+
+              <!-- Item 02 -->
+              <div class="py-3 flex items-center justify-between gap-3">
+                <div class="flex items-center gap-3">
+                  <div class="w-8 h-8 rounded-lg bg-slate-100 text-slate-500 text-xs font-semibold flex items-center justify-center shrink-0">
+                    02
+                  </div>
+                  <div>
+                    <div class="text-xs font-semibold text-slate-800">10 NOV 2026</div>
+                    <div class="text-[11.5px] text-slate-400 mt-0.5">R$ 1.284,90</div>
+                  </div>
+                </div>
+                <span class="px-2.5 py-1 rounded-md text-[11px] font-medium bg-slate-100 text-slate-600">
+                  Próxima
+                </span>
+              </div>
+
+              <!-- Item 03 -->
+              <div class="py-3 flex items-center justify-between gap-3">
+                <div class="flex items-center gap-3">
+                  <div class="w-8 h-8 rounded-lg bg-slate-100 text-slate-500 text-xs font-semibold flex items-center justify-center shrink-0">
+                    03
+                  </div>
+                  <div>
+                    <div class="text-xs font-semibold text-slate-800">10 DEZ 2026</div>
+                    <div class="text-[11.5px] text-slate-400 mt-0.5">R$ 1.284,90</div>
+                  </div>
+                </div>
+                <span class="px-2.5 py-1 rounded-md text-[11px] font-medium bg-slate-100 text-slate-600">
+                  Agendada
+                </span>
+              </div>
+
+              <!-- Item 04 -->
+              <div class="py-3 last:pb-1 flex items-center justify-between gap-3">
+                <div class="flex items-center gap-3">
+                  <div class="w-8 h-8 rounded-lg bg-slate-100 text-slate-500 text-xs font-semibold flex items-center justify-center shrink-0">
+                    04
+                  </div>
+                  <div>
+                    <div class="text-xs font-semibold text-slate-800">10 JAN 2027</div>
+                    <div class="text-[11.5px] text-slate-400 mt-0.5">R$ 1.284,90</div>
+                  </div>
+                </div>
+                <span class="px-2.5 py-1 rounded-md text-[11px] font-medium bg-slate-100 text-slate-600">
+                  Agendada
+                </span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+      </div>
+
+    </main>
+  </div>
+
+</body>
+</html>
